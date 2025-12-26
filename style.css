@@ -377,3 +377,6 @@ footer a:hover {
     transform: translateY(0) scale(1) !important;
     transition: opacity 0.6s, transform 0.6s;
 }   
+li {
+    margin: 20px;
+}
